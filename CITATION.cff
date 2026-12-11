@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Si usas este trabajo, por favor cítalo y menciona a su autor."
+title: "Talleres de Inteligencia Computacional: clasificadores lineales y LMS"
+type: software
+authors:
+  - family-names: Nieto Cruz
+    given-names: Hosman Javier
+repository-code: "https://github.com/oHs-coder/Computational-Intelligence-Workshops"
+license: MIT
